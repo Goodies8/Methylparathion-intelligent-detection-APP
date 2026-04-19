@@ -1,0 +1,5 @@
+tube_id,center_x,center_y,radius,pred_concentration_ng_ml,roi_path
+1,91,76,51,38.54910659790039,E:\8\artifacts\multi_tube_predict\1_tube_01_roi.png
+2,283,95,73,3.3874218463897705,E:\8\artifacts\multi_tube_predict\1_tube_02_roi.png
+3,88,269,47,54.01702117919922,E:\8\artifacts\multi_tube_predict\1_tube_03_roi.png
+4,296,260,53,17.562152862548828,E:\8\artifacts\multi_tube_predict\1_tube_04_roi.png
